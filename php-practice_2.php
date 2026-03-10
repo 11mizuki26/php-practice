@@ -4,21 +4,17 @@ echo "1から100までのカウントを開始します\n\n";
 
 for ($i = 1; $i <= 100; $i++) {
 
-    if ($i % 4 == 0 && $i % 5 == 0) {
+    if ($i % 4 === 0 && $i % 5 === 0) {
         echo "tic-tac\n";
         
-    } else {
-        if ($i % 4 == 0) {
-            echo "tic\n";
+    } elseif ($i % 4 === 0) {
+        echo "tic\n";
             
-        } else {
-            if ($i % 5 == 0) {
-                echo "tac\n";
+    } elseif ($i % 5 === 0) {
+        echo "tac\n";
                 
-            } else {
-                echo $i . "\n";
-            }
-        }
+    } else {
+        echo $i . "\n";
     }
 }
 
@@ -64,7 +60,7 @@ class Student
     }
 }
 
-$student = new Student(120, "西村");
+$student = new Student(120, "山田");
 
 echo '学籍番号' . $student->studentId . '番の生徒は' . $student->studentName . 'です。';
 
