@@ -3,16 +3,12 @@
 echo "1から100までのカウントを開始します\n\n";
 
 for ($i = 1; $i <= 100; $i++) {
-
     if ($i % 4 === 0 && $i % 5 === 0) {
-        echo "tic-tac\n";
-        
+        echo "tic-tac\n";   
     } elseif ($i % 4 === 0) {
-        echo "tic\n";
-            
+        echo "tic\n";        
     } elseif ($i % 5 === 0) {
-        echo "tac\n";
-                
+        echo "tac\n";            
     } else {
         echo $i . "\n";
     }
@@ -45,13 +41,11 @@ class Student
 {
     public $studentId;
     public $studentName;
-
     public function __construct($id, $name)
     {
         $this->studentId = $id;
         $this->studentName = $name;
     }
-
     public function attend($subject)
     {
         echo $this->studentName . 'は' . 
@@ -59,7 +53,6 @@ class Student
         $this->studentId;
     }
 }
-
 $student = new Student(120, "山田");
 
 echo '学籍番号' . $student->studentId . '番の生徒は' . $student->studentName . 'です。';

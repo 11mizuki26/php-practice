@@ -49,7 +49,7 @@ foreach ($kanto as $capital) {
 
 // Q8 連想配列-2
 foreach ($kanto as $pref => $capital) {
-  if ($pref == "埼玉県") {
+  if ($pref === "埼玉県") {
     echo $pref . "の県庁所在地は、" . $capital . "です。";
   }
 }
@@ -72,8 +72,7 @@ foreach ($kanto as $pref => $capital) {
 // Q10 関数-1
 function hello($name = "金谷")
 {
-    echo $name . "さん、こんにちは。" . "\n";
-    
+    echo $name . "さん、こんにちは。" . "\n";   
 }
 
 hello();
@@ -84,9 +83,7 @@ function calcTaxInPrice($price)
 {
     return $price * 1.1;
 }
-
 $price = 1000;
-
 $taxInPrice = calcTaxInPrice($price);
 
 echo $price . "円の商品の税込価格は" . $taxInPrice . "円です。";
@@ -94,7 +91,7 @@ echo $price . "円の商品の税込価格は" . $taxInPrice . "円です。";
 // Q12 関数とif文
 function distinguishNum($num)
 {
-    if ($num % 2 == 1) {
+    if ($num % 2 === 1) {
         return $num . "は奇数です。";
     } else {
         return $num . "は偶数です。";
@@ -109,13 +106,10 @@ function evaluateGrade($grade) {
     switch ($grade){
         case "A":
         case "B":
-            return "合格です。";
-            
+            return "合格です。";   
         case "C":
-            return "合格ですが追加課題があります。";
-            
+            return "合格ですが追加課題があります。";    
         case "D": "不合格です。";
-        
         default:
             return "判定不明です。講師に問い合わせてください。";
     }
